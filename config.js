@@ -31,6 +31,12 @@ window.MARINA_CONFIG = {
   // 36 = Воронеж и Воронежская область
   showcaseRegions: "36",
 
+  // Город/регион агента для динамических вопросов квиза и заголовков
+  cityName: "Воронеж",
+  cityIn: "в Воронеж",
+  regionShort: "Воронеж",
+  quickCities: ["Воронеж", "Москва", "Ростов-на-Дону"],
+
   // Открытые поля очищены — вся отправка идёт через leadProxyUrl
   telegramBotToken: "",
   telegramChatId: "",

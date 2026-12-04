@@ -15,7 +15,7 @@
     roleTitle: "Эксперт по недвижимости • Все города России",
     agencyName: "НАШЕ АГЕНТСТВО",
     agencySlogan: "НЕДВИЖИМОСТЬ ДЛЯ ЖИЗНИ",
-    branchInfo: "Филиал: Санкт-Петербург, ЛО и все города России",
+    branchInfo: "Филиал: Воронеж, Воронежская обл. и все города России",
     headOfficeInfo: "Головной офис: г. Ростов-на-Дону, ул. Мечникова, 114",
     phone: "+7 900 306 92 88",
     phoneDigits: "79003069288",
@@ -25,6 +25,11 @@
     maxLink: "https://max.ru/u/f9LHodD0cOIU6LUC005Vnyp9tiCvzGV9gjGuvDiHwqalAToUtyX7tgC09qM",
     photoUrl: "./assets/natalya-portrait.jpg?v=20261204",
     leadProxyUrl: "",
+    showcaseRegions: "36",
+    cityName: "Воронеж",
+    cityIn: "в Воронеж",
+    regionShort: "Воронеж",
+    quickCities: ["Воронеж", "Москва", "Ростов-на-Дону"],
     telegramBotToken: "",
     telegramChatId: "",
     crmSyncTopic: ""
@@ -199,8 +204,41 @@
       };
     }
 
+    // Dynamic city localization for advantages, remote section, and quiz
+    var regionText = cfg.regionShort || cfg.cityName || "Россия";
+    var cityText = cfg.cityName || "вашем городе";
+    var cityInText = cfg.cityIn || ("в " + cityText);
+
+    var advDevTitle = document.getElementById("advantagesDevelopersTitle");
+    if (advDevTitle) {
+      advDevTitle.textContent = "Независимое сравнение 40+ застройщиков (" + regionText + " и вся Россия)";
+    }
+    var remoteTitle = document.getElementById("remoteSectionTitle");
+    if (remoteTitle) {
+      remoteTitle.textContent = "Дистанционная покупка (" + cityText + " и любой город России)";
+    }
+    var relocateBtn = document.getElementById("quizRelocateBtn");
+    if (relocateBtn) {
+      var relocateVal = "Переезд " + cityInText;
+      relocateBtn.setAttribute("data-value", relocateVal);
+      var relocateTitle = relocateBtn.querySelector(".option-card__title");
+      if (relocateTitle) relocateTitle.textContent = relocateVal;
+    }
+    var quickPillsEl = document.getElementById("quickCityPills");
+    if (quickPillsEl && Array.isArray(cfg.quickCities) && cfg.quickCities.length > 0) {
+      quickPillsEl.innerHTML = cfg.quickCities
+        .map(function (c) {
+          return '<button type="button" class="mini-pill" data-city="' + escapeHtml(c) + '">' + escapeHtml(c) + "</button>";
+        })
+        .join("");
+    }
+    var inputCityEl = document.getElementById("inputCity");
+    if (inputCityEl) {
+      inputCityEl.placeholder = "Например: " + cityText + " или другой город";
+    }
+
     // Contact links (Hero + Footer)
-    var greeting = "Здравствуйте, " + cfg.agentName + "! Пишу с вашей визитки по подбору новостройки (СПб, ЛО и города России).";
+    var greeting = "Здравствуйте, " + cfg.agentName + "! Пишу с вашей визитки по подбору новостройки (" + regionText + " и города России).";
     var tgHref = buildTelegramUrl(greeting);
     var waHref = cfg.whatsappLink || buildWhatsAppUrl(greeting);
     var maxHref = cfg.maxLink || "https://max.ru/u/f9LHodD0cOIU6LUC005Vnyp9tiCvzGV9gjGuvDiHwqalAToUtyX7tgC09qM";
@@ -358,7 +396,7 @@
         "• Первый взнос: " + calcState.downPct + "% (" + formatRub(downRub) + ")\n" +
         "• Срок: " + pluralYears(calcState.termYears) + "\n" +
         "• Платёж: ~" + formatRub(monthly) + "/мес\n" +
-        "Подскажите, какие ЖК в Воронеже или других городах России подойдут под эти параметры?";
+        "Подскажите, какие ЖК (" + (cfg.regionShort || cfg.cityName || "в России") + ") подойдут под эти параметры?";
       directLink.setAttribute("href", buildTelegramUrl(calcMsg));
     }
   }
