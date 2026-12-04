@@ -2059,11 +2059,50 @@ input[type="range"] {
   background: linear-gradient(90deg, #c7861b 0%, #f7c959 100%) !important;
 }
 
+html,
+body,
+input,
+textarea,
+select {
+  color-scheme: dark;
+}
+
 .text-input:-webkit-autofill,
-input:-webkit-autofill {
+.text-input:-webkit-autofill:hover,
+.text-input:-webkit-autofill:active,
+.calc-manual-input:-webkit-autofill,
+.calc-manual-input:-webkit-autofill:hover,
+.calc-manual-input:-webkit-autofill:active,
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:active,
+.text-input:autofill,
+.calc-manual-input:autofill,
+input:autofill {
+  background-color: #161d2b !important;
+  background-image: none !important;
   -webkit-box-shadow: 0 0 0 1000px #161d2b inset !important;
+  box-shadow: 0 0 0 1000px #161d2b inset !important;
   -webkit-text-fill-color: #ffffff !important;
+  color: #ffffff !important;
   caret-color: #f7c959 !important;
+  transition: background-color 999999s ease-in-out 0s, color 999999s ease-in-out 0s !important;
+}
+
+.text-input:-webkit-autofill:focus,
+.calc-manual-input:-webkit-autofill:focus,
+input:-webkit-autofill:focus,
+.text-input:autofill:focus,
+.calc-manual-input:autofill:focus,
+input:autofill:focus {
+  background-color: #1c2436 !important;
+  background-image: none !important;
+  -webkit-box-shadow: 0 0 0 1000px #1c2436 inset, 0 0 0 3px rgba(247, 201, 89, 0.22) !important;
+  box-shadow: 0 0 0 1000px #1c2436 inset, 0 0 0 3px rgba(247, 201, 89, 0.22) !important;
+  -webkit-text-fill-color: #ffffff !important;
+  color: #ffffff !important;
+  caret-color: #f7c959 !important;
+  border-color: #f7c959 !important;
 }
 
 .btn-text-reset,
