@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#07090D" />
+  <title>Наталья Касьянова — Эксперт по недвижимости • Воронеж и все города России | Наше Агентство</title>
+  <meta
+    name="description"
+    content="Подбор новостроек Санкт-Петербурга, Ленинградской области и всех городов России без комиссии (0%). Дистанционные сделки по всей РФ. «Наше Агентство»."
+  />
+
+  <!-- Fonts: Manrope + Cormorant Garamond (graceful fallback offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Telegram Mini App SDK (safe no-op in regular browsers) -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+  <link rel="stylesheet" href="./styles.css?v=20261204-1" />
+</head>
+<body>
+  <div class="page-backdrop" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <!-- =================================================================== -->
+    <!-- 1. HERO BUSINESS CARD                                               -->
+    <!-- =================================================================== -->
+    <header class="hero-card" id="top">
+      <div class="hero-spb-skyline" aria-hidden="true"></div>
+      <div class="hero-ornament" aria-hidden="true"></div>
+
+      <div class="hero-top-bar">
+        <div class="agency-brand">
+          <div class="agency-emblem agency-emblem--photo">
+            <img src="./assets/agency-badge.jpg" alt="Логотип Наше Агентство" />
+          </div>
+          <div class="agency-titles">
+            <span class="agency-name" data-bind="agencyName">НАШЕ АГЕНТСТВО</span>
+            <span class="agency-slogan" data-bind="agencySlogan">НЕДВИЖИМОСТЬ ДЛЯ ЖИЗНИ</span>
+          </div>
+        </div>
+
+        <span class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          На связи
+        </span>
+      </div>
+
+      <div class="hero-profile">
+        <div class="avatar-frame avatar-frame--gold-ring" id="avatarFrame">
+          <span class="avatar-monogram" id="avatarMonogram">М</span>
+          <img id="avatarImage" class="avatar-image" src="./assets/natalya-portrait.jpg?v=20261204" alt="Наталья Касьянова — эксперт по недвижимости" />
+        </div>
+
+        <div class="hero-identity">
+          <h1 class="hero-name hero-name--gold" data-bind="agentName">Наталья Касьянова</h1>
+          <p class="hero-role" data-bind="roleTitle">Эксперт по недвижимости • Все города России</p>
+          <div class="hero-direct-lines">
+            <a class="hero-direct-link" id="heroDirectPhone" href="tel:+79003069288">
+              <span class="hero-direct-icon">📞</span>
+              <span data-bind="phone">+7 900 306 92 88</span>
+            </a>
+            <a class="hero-direct-link" id="heroDirectEmail" href="mailto:kasyanovanv1986@mail.ru">
+              <span class="hero-direct-icon">✉️</span>
+              <span data-bind="email">kasyanovanv1986@mail.ru</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-ribbon">ЭКСПЕРТ ПО НЕДВИЖИМОСТИ • ВСЕ ГОРОДА РОССИИ</div>
+
+      <div class="hero-metrics" aria-label="Ключевые преимущества">
+        <div class="metric-item">
+          <span class="metric-value">Кэшбэк</span>
+          <span class="metric-label">За рекомендацию</span>
+        </div>
+        <div class="metric-divider" aria-hidden="true"></div>
+        <div class="metric-item">
+          <span class="metric-value">40+</span>
+          <span class="metric-label">Застройщиков</span>
+        </div>
+        <div class="metric-divider" aria-hidden="true"></div>
+        <div class="metric-item">
+          <span class="metric-value">100%</span>
+          <span class="metric-label">Онлайн-сделка</span>
+        </div>
+      </div>
+
+      <!-- 1-Tap Contact Buttons -->
+      <div class="contact-grid" role="group" aria-label="Связаться с Натальей">
+        <a id="btnHeroTelegram" class="contact-btn contact-btn--tg" href="#" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+          </svg>
+          <span>Telegram</span>
+        </a>
+
+        <a id="btnHeroWhatsapp" class="contact-btn contact-btn--wa" href="#" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2c-5.516 0-9.998 4.482-9.998 9.998 0 1.763.461 3.485 1.337 5.002L2 22l5.134-1.346a9.947 9.947 0 0 0 4.897 1.281h.004c5.515 0 9.997-4.482 9.997-9.998A9.93 9.93 0 0 0 19.103 4.9 9.935 9.935 0 0 0 12.031 2zm5.826 14.21c-.246.693-1.431 1.326-1.994 1.409-.51.076-1.158.108-1.869-.118-.431-.137-.984-.321-1.691-.627-2.976-1.285-4.918-4.294-5.066-4.492-.148-.198-1.209-1.608-1.209-3.067 0-1.459.764-2.176 1.036-2.473.271-.296.592-.37.79-.37.197 0 .395.002.567.011.182.009.426-.069.667.509.246.593.839 2.049.913 2.197.074.148.123.321.024.519-.098.197-.148.321-.296.494-.148.173-.311.386-.444.519-.148.148-.302.309-.13.605.173.296.768 1.267 1.649 2.052 1.134 1.011 2.089 1.324 2.385 1.472.296.148.469.124.642-.074.173-.197.741-.864.938-1.161.197-.296.395-.247.667-.148.271.099 1.728.815 2.024.963.296.148.494.222.568.346.074.123.074.716-.172 1.409z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <a id="btnHeroMax" class="contact-btn contact-btn--max" href="#" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span>MAX</span>
+        </a>
+
+        <a id="btnHeroCall" class="contact-btn contact-btn--call" href="#">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>Позвонить</span>
+        </a>
+      </div>
+
+      <!-- Primary CTA -->
+      <button type="button" class="btn-primary-gold hero-cta" id="btnHeroQuiz">
+        <span>Подбор квартиры бесплатно</span>
+        <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14" />
+          <path d="M13 5l7 7-7 7" />
+        </svg>
+      </button>
+    </header>
+
+    <!-- Quick Jump Navigation -->
+    <nav class="quick-nav" aria-label="Разделы страницы">
+      <a href="#benefits" class="quick-nav__item">Почему со мной</a>
+      <a href="#showcase" class="quick-nav__item">Примеры</a>
+      <a href="#remote" class="quick-nav__item">Дистанционно</a>
+      <a href="#calculator" class="quick-nav__item">Калькулятор</a>
+    </nav>
+
+    <!-- =================================================================== -->
+    <!-- 2. ANTI-BYPASS BLOCK                                                -->
+    <!-- =================================================================== -->
+    <section class="section-card" id="benefits">
+      <div class="section-head">
+        <span class="section-eyebrow">Честные условия</span>
+        <h2 class="section-title">Почему выгоднее покупать через меня, а не напрямую у застройщика</h2>
+      </div>
+
+      <div class="benefits-list">
+        <article class="benefit-item">
+          <div class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-2 0-3 1-3 2.2 0 1.4 1.2 2 3 2.3 1.8.3 3 .9 3 2.3 0 1.3-1.2 2.2-3 2.2-1.5 0-2.6-.6-3.1-1.6" />
+              <path d="M12 6.5v11" />
+            </svg>
+          </div>
+          <div class="benefit-body">
+            <h3>0 ₽ комиссия — цена 1-в-1 с отделом продаж</h3>
+            <p>Вы покупаете квартиру по официальной цене застройщика со всеми действующими акциями. Мою работу оплачивает застройщик из партнёрского бюджета.</p>
+          </div>
+        </article>
+
+        <article class="benefit-item">
+          <div class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 21h18" />
+              <path d="M5 21V7l7-4 7 4v14" />
+              <path d="M9 21v-4h6v4" />
+              <path d="M9 10h.01" />
+              <path d="M15 10h.01" />
+              <path d="M9 13.5h.01" />
+              <path d="M15 13.5h.01" />
+            </svg>
+          </div>
+          <div class="benefit-body">
+            <h3>Независимое сравнение 40+ застройщиков СПб, ЛО и всех городов России</h3>
+            <p>Менеджер одного ЖК хвалит только свой проект. Я объективно сравниваю локации, качество отделки, транспорт, школы и риски по всему рынку.</p>
+          </div>
+        </article>
+
+        <article class="benefit-item">
+          <div class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+          </div>
+          <div class="benefit-body">
+            <h3>Ипотека в нескольких банках + закрытые акции</h3>
+            <p>Подаём единую заявку сразу в ведущие банки для максимального процента одобрения и открываем доступ к закрытым стартам продаж и переуступкам.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Highlighted Warning Callout -->
+      <div class="warning-callout" role="note">
+        <div class="warning-callout__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+            <line x1="12" y1="9" x2="12" y2="13" />
+            <line x1="12" y1="17" x2="12.01" y2="17" />
+          </svg>
+        </div>
+        <p class="warning-callout__text">
+          <strong>Важно:</strong> не оставляйте свой номер на сайтах застройщиков до нашего разговора — иначе их система закрепит вас за колл-центром и закроет доступ к бесплатному полному сопровождению сделки и партнёрским скидкам.
+        </p>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. ANONYMOUS SHOWCASE                                               -->
+    <!-- =================================================================== -->
+    <section class="section-card" id="showcase">
+      <div class="section-head">
+        <span class="section-eyebrow">Анонимная витрина</span>
+        <h2 class="section-title">Примеры актуальных подборок без привязки к одному ЖК</h2>
+        <p class="section-desc">
+          Нажмите на любой вариант — я подставлю этот бюджет в квиз и пришлю вам актуальные планировки и расчёты.
+        </p>
+        <p class="showcase-updated" id="showcaseUpdatedNote">Подборка обновляется каждые 2 дня по данным реестра новостроек</p>
+      </div>
+
+      <div class="showcase-grid" id="showcaseGrid">
+        <button
+          type="button"
+          class="showcase-card"
+          data-showcase
+          data-budget="8–11"
+          data-budget-exact="9.5"
+          data-rooms="2-Евро"
+          data-goal="Для себя"
+          data-label="Приморский р-н • 2Е у метро"
+        >
+          <div class="showcase-card__top">
+            <span class="showcase-badge">Комфорт+ • У метро</span>
+            <span class="showcase-tag">Чистовая отделка</span>
+          </div>
+          <h3 class="showcase-card__title">Приморский р-н • 2Е у метро</h3>
+          <p class="showcase-card__meta">Просторная кухня-гостиная, развитая инфраструктура, парки и быстрый выезд к заливу.</p>
+          <div class="showcase-card__footer">
+            <div class="showcase-price">
+              <span class="showcase-price__main">от 44 000 ₽/мес</span>
+              <span class="showcase-price__sub">Ориентир бюджета: ~9.5 млн ₽</span>
+            </div>
+            <span class="showcase-action">Подобрать →</span>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          class="showcase-card"
+          data-showcase
+          data-budget="6–8"
+          data-budget-exact="7.5"
+          data-rooms="1к"
+          data-goal="Переезд в СПб"
+          data-label="Невский р-н • 1к с отделкой у Невы"
+        >
+          <div class="showcase-card__top">
+            <span class="showcase-badge">У набережной • Город</span>
+            <span class="showcase-tag">Ключи 2026</span>
+          </div>
+          <h3 class="showcase-card__title">Невский р-н • 1к с отделкой у Невы</h3>
+          <p class="showcase-card__meta">Пешая доступность до метро, уютные закрытые дворы и удобный маршрут в центр Петербурга.</p>
+          <div class="showcase-card__footer">
+            <div class="showcase-price">
+              <span class="showcase-price__main">от 36 000 ₽/мес</span>
+              <span class="showcase-price__sub">Ориентир бюджета: ~7.5 млн ₽</span>
+            </div>
+            <span class="showcase-action">Подобрать →</span>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          class="showcase-card"
+          data-showcase
+          data-budget="до 6"
+          data-budget-exact="4.8"
+          data-rooms="Студия"
+          data-goal="Инвестиция"
+          data-label="Ближний пригород ЛО • Студия/1к"
+        >
+          <div class="showcase-card__top">
+            <span class="showcase-badge">Старт / Инвестиция</span>
+            <span class="showcase-tag">Высокий спрос</span>
+          </div>
+          <h3 class="showcase-card__title">Ближний пригород ЛО • Студия/1к для старта или инвестиций</h3>
+          <p class="showcase-card__meta">Идеальный входной билет в недвижимость Петербурга: для студента, первого жилья или аренды.</p>
+          <div class="showcase-card__footer">
+            <div class="showcase-price">
+              <span class="showcase-price__main">от 21 000 ₽/мес</span>
+              <span class="showcase-price__sub">Ориентир бюджета: ~4.8 млн ₽</span>
+            </div>
+            <span class="showcase-action">Подобрать →</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. 5-STEP REMOTE DEAL GUIDE                                         -->
+    <!-- =================================================================== -->
+    <section class="section-card" id="remote">
+      <div class="section-head">
+        <span class="section-eyebrow">Без перелётов и лишних трат</span>
+        <h2 class="section-title">Дистанционная покупка в Воронеже и любом городе России</h2>
+        <p class="section-desc">
+          Проводим сделку «под ключ» по всей России с защитой ваших средств через банковский счёт эскроу.
+        </p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-step">
+          <div class="timeline-num">1</div>
+          <div class="timeline-content">
+            <h3>Онлайн-подбор и видеообзор</h3>
+            <p>Согласуем цели и бюджет, проведём видеовстречу с разбором районов, планировок, видов из окна и реального хода стройки.</p>
+          </div>
+        </li>
+        <li class="timeline-step">
+          <div class="timeline-num">2</div>
+          <div class="timeline-content">
+            <h3>Фиксация цены и бронь</h3>
+            <p>Бронируем выбранную квартиру напрямую у застройщика, фиксируя стоимость и партнёрские скидки на период оформления.</p>
+          </div>
+        </li>
+        <li class="timeline-step">
+          <div class="timeline-num">3</div>
+          <div class="timeline-content">
+            <h3>Одобрение ипотеки онлайн</h3>
+            <p>Отправляем единую анкету в ведущие банки дистанционно, проверяем условия страхования и выбираем лучшую ставку.</p>
+          </div>
+        </li>
+        <li class="timeline-step">
+          <div class="timeline-num">4</div>
+          <div class="timeline-content">
+            <h3>Эскроу и УКЭП</h3>
+            <p>Деньги размещаются на защищённом счёте эскроу в вашем городе, а для подписания выпускается усиленная электронная подпись (УКЭП).</p>
+          </div>
+        </li>
+        <li class="timeline-step">
+          <div class="timeline-num">5</div>
+          <div class="timeline-content">
+            <h3>Электронная регистрация ДДУ в Росреестре</h3>
+            <p>Подписываете документы онлайн с телефона — зарегистрированный ДДУ и выписка ЕГРН приходят напрямую на вашу почту.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="office-trust-strip">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+        <span data-bind="headOfficeInfo">Головной офис: г. Ростов-на-Дону, ул. Мечникова, 114</span>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. INTERACTIVE MORTGAGE CALCULATOR                                  -->
+    <!-- =================================================================== -->
+    <section class="section-card" id="calculator">
+      <div class="section-head">
+        <span class="section-eyebrow">Интерактивный расчёт</span>
+        <h2 class="section-title">Калькулятор ипотеки и рассрочки</h2>
+      </div>
+
+      <!-- Program Presets -->
+      <div class="calc-presets" role="radiogroup" aria-label="Программа покупки">
+        <button type="button" class="preset-btn is-active" data-preset="family" data-rate="6" data-base-name="Семейная" data-name="Семейная 6%" data-default-term="20">
+          <span class="preset-btn__name">Семейная</span>
+          <span class="preset-btn__rate">6%</span>
+        </button>
+        <button type="button" class="preset-btn" data-preset="it" data-rate="6" data-base-name="IT-ипотека" data-name="IT-ипотека 6%" data-default-term="20">
+          <span class="preset-btn__name">IT-ипотека</span>
+          <span class="preset-btn__rate">6%</span>
+        </button>
+        <button type="button" class="preset-btn" data-preset="standard" data-rate="19" data-base-name="Стандартная" data-name="Стандартная 19%" data-default-term="20">
+          <span class="preset-btn__name">Стандартная</span>
+          <span class="preset-btn__rate">19%</span>
+        </button>
+        <button type="button" class="preset-btn" data-preset="installment" data-rate="0" data-base-name="Рассрочка" data-name="Рассрочка 0%" data-default-term="3">
+          <span class="preset-btn__name">Рассрочка</span>
+          <span class="preset-btn__rate">0%</span>
+        </button>
+      </div>
+
+      <!-- Rate Selector Chips for Family & Standard Mortgages -->
+      <div class="calc-rates-panel" id="calcRatesPanel">
+        <span class="calc-rates-panel__label" id="calcRatesLabel">Ставка по семейной ипотеке:</span>
+        <div class="calc-rates-grid" id="calcRatesGrid" role="radiogroup" aria-label="Выбор процентной ставки">
+          <button type="button" class="rate-chip" data-rate="2">2%</button>
+          <button type="button" class="rate-chip" data-rate="5.5">5.5%</button>
+          <button type="button" class="rate-chip is-active" data-rate="6">6%</button>
+          <button type="button" class="rate-chip" data-rate="7.5">7.5%</button>
+          <button type="button" class="rate-chip" data-rate="8">8%</button>
+          <button type="button" class="rate-chip" data-rate="10">10%</button>
+          <button type="button" class="rate-chip" data-rate="12">12%</button>
+        </div>
+      </div>
+
+      <!-- Sliders & Manual Inputs -->
+      <div class="calc-controls">
+        <div class="slider-group">
+          <div class="slider-header">
+            <label for="calcPriceManual">Стоимость квартиры</label>
+            <strong class="slider-value" id="calcPriceDisplay">8.5 млн ₽</strong>
+          </div>
+          <div class="calc-manual-field">
+            <input
+              type="text"
+              inputmode="numeric"
+              id="calcPriceManual"
+              class="calc-manual-input"
+              value="8 500 000"
+              placeholder="Например, 8 500 000"
+              aria-label="Стоимость квартиры в рублях"
+            />
+            <span class="calc-manual-unit">₽</span>
+          </div>
+          <input type="range" id="calcPrice" min="4" max="30" step="0.1" value="8.5" />
+          <div class="slider-bounds">
+            <span>4 млн ₽</span>
+            <span>30 млн ₽</span>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <div class="slider-header">
+            <label for="calcDownRubManual">Первоначальный взнос</label>
+            <strong class="slider-value">
+              <span id="calcDownPctDisplay">20%</span>
+              <span class="slider-subval" id="calcDownRubDisplay">(1 700 000 ₽)</span>
+            </strong>
+          </div>
+          <div class="calc-manual-field">
+            <input
+              type="text"
+              inputmode="numeric"
+              id="calcDownRubManual"
+              class="calc-manual-input"
+              value="1 700 000"
+              placeholder="Например, 1 700 000"
+              aria-label="Первоначальный взнос в рублях"
+            />
+            <span class="calc-manual-unit">₽</span>
+          </div>
+          <input type="range" id="calcDownPct" min="0" max="70" step="1" value="20" />
+          <div class="slider-bounds">
+            <span>0% (Без ПВ)</span>
+            <span>70%</span>
+          </div>
+          <div class="calc-down-chips" id="calcDownChips" role="radiogroup" aria-label="Быстрый выбор первого взноса">
+            <button type="button" class="down-chip" data-down="0">Без ПВ (0%)</button>
+            <button type="button" class="down-chip" data-down="15">15%</button>
+            <button type="button" class="down-chip is-active" data-down="20">20%</button>
+            <button type="button" class="down-chip" data-down="30">30%</button>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <div class="slider-header">
+            <label for="calcTermManual">Срок выплаты</label>
+            <strong class="slider-value" id="calcTermDisplay">20 лет</strong>
+          </div>
+          <div class="calc-manual-field calc-manual-field--short">
+            <input
+              type="text"
+              inputmode="numeric"
+              id="calcTermManual"
+              class="calc-manual-input"
+              value="20"
+              placeholder="20"
+              aria-label="Срок выплаты в годах"
+            />
+            <span class="calc-manual-unit">лет</span>
+          </div>
+          <input type="range" id="calcTerm" min="1" max="30" step="1" value="20" />
+          <div class="slider-bounds">
+            <span>1 год</span>
+            <span>30 лет</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Summary Display -->
+      <div class="calc-result">
+        <div class="calc-result__primary">
+          <span class="calc-result__label">Ориентировочный платёж</span>
+          <div class="calc-result__payment" id="calcMonthlyDisplay">48 717 ₽/мес</div>
+          <span class="calc-result__note" id="calcProgramNote">Программа: Семейная 6% • без учёта индивидуальных субсидий</span>
+        </div>
+
+        <div class="calc-result__grid">
+          <div class="calc-stat">
+            <span class="calc-stat__label">Первый взнос</span>
+            <strong class="calc-stat__val" id="calcStatDown">1 700 000 ₽</strong>
+          </div>
+          <div class="calc-stat">
+            <span class="calc-stat__label">Сумма кредита</span>
+            <strong class="calc-stat__val" id="calcStatLoan">6 800 000 ₽</strong>
+          </div>
+          <div class="calc-stat">
+            <span class="calc-stat__label">Ставка</span>
+            <strong class="calc-stat__val" id="calcStatRate">6%</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-actions">
+        <button type="button" class="btn-primary-gold" id="btnSendCalcToMarina">
+          <span>Отправить расчёт Наталье</span>
+          <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="M13 5l7 7-7 7" />
+          </svg>
+        </button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="calc-direct-link" id="btnCalcDirectTg">
+          Или сразу открыть Telegram с этим расчётом →
+        </a>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. 5-STEP LEAD QUIZ                                                 -->
+    <!-- =================================================================== -->
+    <section class="section-card section-card--quiz" id="quiz">
+      <div class="section-head">
+        <span class="section-eyebrow">Персональная подборка</span>
+        <h2 class="section-title">Получить закрытую подборку за 15 минут</h2>
+        <p class="section-desc">
+          Ответьте на 5 коротких вопросов — подберу 3–5 лучших вариантов с планировками, ценами и расчётом ипотеки.
+        </p>
+      </div>
+
+      <!-- Context Banner (shown when pre-filled from Showcase or Calculator) -->
+      <div class="quiz-context-banner hidden" id="quizContextBanner">
+        <span class="quiz-context-banner__text" id="quizContextText"></span>
+        <button type="button" class="quiz-context-banner__clear" id="btnClearContext" aria-label="Сбросить предвыбор">✕</button>
+      </div>
+
+      <!-- Quiz Form Container -->
+      <div id="quizBody">
+        <div class="quiz-progress">
+          <div class="quiz-progress__meta">
+            <span id="quizStepLabel">Шаг 1 из 5</span>
+            <span id="quizStepPercent">20%</span>
+          </div>
+          <div class="quiz-progress__track">
+            <div class="quiz-progress__fill" id="quizProgressFill" style="width: 20%"></div>
+          </div>
+        </div>
+
+        <form id="leadQuizForm" novalidate>
+          <!-- STEP 1: Цель покупки -->
+          <div class="quiz-step is-active" data-step="1">
+            <h3 class="quiz-question">1. Какая цель покупки?</h3>
+            <div class="option-grid">
+              <button type="button" class="option-card" data-field="goal" data-value="Для себя">
+                <span class="option-card__title">Для себя</span>
+                <span class="option-card__sub">Комфортное жильё для жизни</span>
+              </button>
+              <button type="button" class="option-card" data-field="goal" data-value="Переезд в СПб">
+                <span class="option-card__title">Переезд в СПб</span>
+                <span class="option-card__sub">Из Ростова-на-Дону или другого города</span>
+              </button>
+              <button type="button" class="option-card" data-field="goal" data-value="Инвестиция">
+                <span class="option-card__title">Инвестиция</span>
+                <span class="option-card__sub">Рост цены или сдача в аренду</span>
+              </button>
+              <button type="button" class="option-card" data-field="goal" data-value="Ребёнку-студенту">
+                <span class="option-card__title">Ребёнку-студенту</span>
+                <span class="option-card__sub">Удобная локация рядом с вузами и метро</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 2: Комнатность -->
+          <div class="quiz-step" data-step="2">
+            <h3 class="quiz-question">2. Какая комнатность интересует?</h3>
+            <div class="chip-grid">
+              <button type="button" class="chip-btn" data-field="rooms" data-value="Студия">Студия</button>
+              <button type="button" class="chip-btn" data-field="rooms" data-value="1к">1-комнатная</button>
+              <button type="button" class="chip-btn" data-field="rooms" data-value="2-Евро">2-Евро</button>
+              <button type="button" class="chip-btn" data-field="rooms" data-value="2к">2-комнатная</button>
+              <button type="button" class="chip-btn" data-field="rooms" data-value="3-Евро+">3-Евро и больше</button>
+            </div>
+          </div>
+
+          <!-- STEP 3: Бюджет и первый взнос -->
+          <div class="quiz-step" data-step="3">
+            <h3 class="quiz-question">3. Бюджет и первоначальный взнос</h3>
+
+            <div class="sub-question">
+              <span class="sub-question__label">Ориентировочный бюджет</span>
+              <div class="chip-grid chip-grid--compact">
+                <button type="button" class="chip-btn" data-field="budget" data-value="до 6">до 6 млн ₽</button>
+                <button type="button" class="chip-btn" data-field="budget" data-value="6–8">6–8 млн ₽</button>
+                <button type="button" class="chip-btn" data-field="budget" data-value="8–11">8–11 млн ₽</button>
+                <button type="button" class="chip-btn" data-field="budget" data-value="11–15">11–15 млн ₽</button>
+                <button type="button" class="chip-btn" data-field="budget" data-value="15+">15+ млн ₽</button>
+              </div>
+              <div class="input-inline-wrap">
+                <label for="quizCustomBudget" class="input-label">Или укажите точную сумму (млн ₽):</label>
+                <input
+                  type="text"
+                  id="quizCustomBudget"
+                  class="text-input"
+                  inputmode="decimal"
+                  placeholder="Например: 8.5"
+                />
+              </div>
+            </div>
+
+            <div class="sub-question">
+              <span class="sub-question__label">Первый взнос</span>
+              <div class="chip-grid chip-grid--compact">
+                <button type="button" class="chip-btn" data-field="downPayment" data-value="Без ПВ (0%)">Без ПВ (0%)</button>
+                <button type="button" class="chip-btn" data-field="downPayment" data-value="15–20%">15–20%</button>
+                <button type="button" class="chip-btn" data-field="downPayment" data-value="20–30%">20–30%</button>
+                <button type="button" class="chip-btn" data-field="downPayment" data-value="30–50%">30–50%</button>
+                <button type="button" class="chip-btn" data-field="downPayment" data-value="50%+ / Наличные">50%+ / Наличные</button>
+                <button type="button" class="chip-btn" data-field="downPayment" data-value="Маткапитал / Субсидия">Маткапитал / Субсидия</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 4: Срок сдачи и отделка -->
+          <div class="quiz-step" data-step="4">
+            <h3 class="quiz-question">4. Срок сдачи и отделка</h3>
+
+            <div class="sub-question">
+              <span class="sub-question__label">Когда планируете ключи?</span>
+              <div class="chip-grid chip-grid--compact">
+                <button type="button" class="chip-btn" data-field="deadline" data-value="Сдан">Сдан (ключи сейчас)</button>
+                <button type="button" class="chip-btn" data-field="deadline" data-value="2026">2026 год</button>
+                <button type="button" class="chip-btn" data-field="deadline" data-value="2027+">2027 и позже</button>
+              </div>
+            </div>
+
+            <div class="sub-question">
+              <span class="sub-question__label">Предпочтения по отделке</span>
+              <div class="chip-grid chip-grid--compact">
+                <button type="button" class="chip-btn" data-field="finishing" data-value="Чистовая">Чистовая (под ключ)</button>
+                <button type="button" class="chip-btn" data-field="finishing" data-value="White Box">White Box (предчистовая)</button>
+                <button type="button" class="chip-btn" data-field="finishing" data-value="Любая отделка">Не принципиально</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 5: Контакт -->
+          <div class="quiz-step" data-step="5">
+            <h3 class="quiz-question">5. Куда прислать закрытую подборку?</h3>
+
+            <div class="form-fields">
+              <div class="field-group">
+                <label for="inputName" class="input-label">Ваше имя *</label>
+                <input
+                  type="text"
+                  id="inputName"
+                  name="clientName"
+                  class="text-input"
+                  autocomplete="name"
+                  placeholder="Например: Анна"
+                  required
+                />
+              </div>
+
+              <div class="field-group">
+                <label for="inputCity" class="input-label">Ваш город</label>
+                <div class="quick-city-pills">
+                  <button type="button" class="mini-pill" data-city="Ростов-на-Дону">Ростов-на-Дону</button>
+                  <button type="button" class="mini-pill" data-city="Санкт-Петербург">Санкт-Петербург</button>
+                  <button type="button" class="mini-pill" data-city="Москва">Москва</button>
+                </div>
+                <input
+                  type="text"
+                  id="inputCity"
+                  name="clientCity"
+                  class="text-input"
+                  autocomplete="address-level2"
+                  placeholder="Например: Ростов-на-Дону или Санкт-Петербург"
+                />
+              </div>
+
+              <div class="field-group">
+                <label for="inputContact" class="input-label">Телефон или Telegram *</label>
+                <input
+                  type="text"
+                  id="inputContact"
+                  name="clientContact"
+                  class="text-input"
+                  autocomplete="tel"
+                  placeholder="+7 (900) 000-00-00 или @username"
+                  required
+                />
+              </div>
+            </div>
+
+            <p class="quiz-error hidden" id="quizError" role="alert"></p>
+
+            <p class="privacy-note">
+              Ваши контакты получает лично <span data-bind="agentName">Наталья</span>. Мы не передаём номера застройщикам и колл-центрам.
+            </p>
+          </div>
+
+          <!-- Quiz Navigation -->
+          <div class="quiz-nav">
+            <button type="button" class="btn-secondary hidden" id="btnQuizBack">← Назад</button>
+            <button type="button" class="btn-primary-emerald" id="btnQuizNext">Далее →</button>
+            <button type="submit" class="btn-primary-gold hidden" id="btnQuizSubmit">
+              <span id="quizSubmitLabel">Получить подборку</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Quiz Success / Confirmation State -->
+      <div class="quiz-success hidden" id="quizSuccess">
+        <div class="success-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </div>
+
+        <h3 class="success-title" id="successTitle">Заявка готова к отправке!</h3>
+        <p class="success-subtitle" id="successSubtitle">
+          Если чат не открылся автоматически, нажмите удобный мессенджер ниже — текст заявки уже заполнен.
+        </p>
+
+        <pre class="lead-preview" id="leadPreviewText"></pre>
+
+        <div class="success-actions">
+          <a id="btnSuccessTg" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary-gold">
+            Отправить в Telegram
+          </a>
+          <a id="btnSuccessWa" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary-emerald">
+            Отправить в WhatsApp
+          </a>
+          <div class="success-actions-row">
+            <button type="button" class="btn-secondary" id="btnSuccessMax">Открыть MAX (с текстом)</button>
+            <button type="button" class="btn-secondary" id="btnCopyLead">Скопировать текст</button>
+          </div>
+          <button type="button" class="btn-text-reset" id="btnQuizReset">Изменить параметры и заполнить заново</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FOOTER                                                              -->
+    <!-- =================================================================== -->
+    <footer class="site-footer">
+      <div class="footer-logo-banner">
+        <img src="./assets/agency-banner.jpg" alt="НАШЕ АГЕНТСТВО — Недвижимость для жизни" />
+      </div>
+      <div class="footer-brand">
+        <strong data-bind="agencyName">НАШЕ АГЕНТСТВО</strong>
+        <span data-bind="branchInfo">Филиал: Санкт-Петербург, ЛО и все города России</span>
+        <span data-bind="headOfficeInfo">Головной офис: г. Ростов-на-Дону, ул. Мечникова, 114</span>
+      </div>
+
+      <div class="footer-contacts">
+        <a id="footerPhoneLink" class="footer-phone" href="tel:+79003069288" data-bind="phone">+7 900 306 92 88</a>
+        <a id="footerEmailLink" class="footer-email" href="mailto:kasyanovanv1986@mail.ru" data-bind="email">kasyanovanv1986@mail.ru</a>
+        <div class="footer-links">
+          <a id="footerTgLink" href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <span>•</span>
+          <a id="footerWaLink" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <span>•</span>
+          <a id="footerMaxLink" href="#" target="_blank" rel="noopener noreferrer">MAX</a>
+        </div>
+      </div>
+
+      <p class="footer-legal">
+        Информация на странице носит ознакомительный характер и не является публичной офертой (ст. 437 ГК РФ).
+      </p>
+    </footer>
+  </main>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Config must load before app.js -->
+  <script src="./config.js?v=20261204-1"></script>
+  <script src="./app.js?v=20261204-1"></script>
+</body>
+</html>
